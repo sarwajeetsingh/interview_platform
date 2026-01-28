@@ -1,0 +1,20 @@
+{
+  "name": "new-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend/vite-project && npm run build --prefix frontend/vite-project  "
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarwajeetsingh/interview_platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sarwajeetsingh/interview_platform/issues"
+  },
+  "homepage": "https://github.com/sarwajeetsingh/interview_platform#readme"
+}
